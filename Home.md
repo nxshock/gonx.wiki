@@ -1,1 +1,3 @@
-Welcome to the gonx wiki!
+# gonx
+
+* [[Documentation|Documentation]]
